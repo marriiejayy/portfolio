@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  /* Custom Nigerian theme colors */
+  --color-naija-green: #008751;
+  --color-naija-white: #FFFFFF;
+  --color-naija-black: #000000;
+  
+  /* Custom spacing */
+  --spacing-128: 32rem;
+  
+  /* Custom animations */
+  --animate-float: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
